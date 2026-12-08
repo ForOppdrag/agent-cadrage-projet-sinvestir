@@ -1,4 +1,6 @@
-# Agent IA de cadrage projet - S'investir
+# Agent IA de cadrage projet — démonstrateur S'investir
+
+[![CI](https://github.com/ForOppdrag/agent-cadrage-projet-sinvestir/actions/workflows/ci.yml/badge.svg)](https://github.com/ForOppdrag/agent-cadrage-projet-sinvestir/actions/workflows/ci.yml)
 
 POC local d'agent IA capable de transformer un brief metier brut en fiche projet structuree, challengee et exploitable par une equipe interne.
 
@@ -40,13 +42,17 @@ cd "%USERPROFILE%\Desktop\Agents IA\agent-cadrage-projet-sinvestir"
 npm install
 ```
 
+Ce dépôt présente un prototype, non un service de production ni une attestation de prestation client. Le fonctionnement complet dépend de la configuration locale des services tiers. Utiliser uniquement des données fictives ou autorisées.
+
 ## Configuration des variables d'environnement
 
 Copier le fichier `.env.example` vers `.env.local`, puis renseigner les valeurs locales.
 
-```bash
-copy .env.example .env.local
+```powershell
+Copy-Item .env.example .env.local
 ```
+
+Sous Linux ou macOS : `cp .env.example .env.local`.
 
 Variables essentielles pour le MVP :
 
@@ -143,3 +149,9 @@ Le POC peut etre presente en 10 minutes :
 4. montrer la fiche projet generee ;
 5. expliquer la validation humaine ;
 6. presenter la roadmap Supabase, Slack, HubSpot, WooCommerce et dashboard.
+
+## Validation et documentation
+
+Le workflow CI construit l'application Next.js. Un build réussi ne valide pas les intégrations externes ni la qualité des réponses des agents.
+
+[Profil Oppdrag.tech](https://github.com/ForOppdrag) · [Site officiel](https://oppdrag.tech/)
